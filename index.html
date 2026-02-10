@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Nikky 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="bgMusic" loop>
+    <source src="assets/romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- HEADING -->
+  <h1>
+    Nikky (Motuu) 🐻💗<br>
+    Will you be Ashish’s Valentine?
+  </h1>
+
+  <!-- BUTTONS -->
+  <div class="buttons">
+    <button class="yes-button" onclick="handleYesClick()">Yes 💘</button>
+    <button class="no-button" onmouseenter="handleNoClick()">No 😤</button>
+  </div>
+
+  <!-- GIF DISPLAY -->
+  <img id="gifDisplay" src="gif1.gif" class="cat">
+
+  <!-- YES MESSAGE (HIDDEN INITIALLY) -->
+  <div id="yesMessage" style="display:none;">
+    <h1 style="color:#e91e63;font-size:48px;margin-top:20px;">
+      SHE SAID YES 💖
+    </h1>
+    <h2>
+      Nikky (Motuu) is officially Ashish’s Valentine 💍😌
+    </h2>
+  </div>
+
+  <!-- JAVASCRIPT (MUST BE LAST) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
